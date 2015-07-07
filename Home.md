@@ -1,9 +1,9 @@
 # Welcome to the edison_workshop wiki!
 
-* Setup Intel Edison 
-* Setup Arduino IDE
+* [[Setup Intel Edison]]
+* [[Setup Arduino IDE]]
 * Experiments
-  * Blink
+  * [[Blink]]
   * LCD Display
   * POT
   * Servo Motor
