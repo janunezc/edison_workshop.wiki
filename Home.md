@@ -1,6 +1,7 @@
 # Welcome to the edison_workshop wiki!
 
 * [[Setup Intel Edison]]
+* [[Flash latest Image]] (optional)
 * [[Setup Arduino IDE]]
 * Experiments
   * [[Blink]]
