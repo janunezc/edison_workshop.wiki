@@ -9,4 +9,5 @@ This procedure flashes the latest LINUX image on the Edison Board
 
 ### STEP 3: Execute the flashing and reboot 
 Using putty execute this command in the LINUX environment of the Edison board.
+
 `reboot ota`
