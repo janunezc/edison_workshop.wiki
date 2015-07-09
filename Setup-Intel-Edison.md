@@ -5,9 +5,15 @@ This procedure shows how to setup Intel Edison drivers and the actual board to p
 
 ##Step 1: Assembly the board
 
-## Step 2: Install FTDI Driver (This allows serial communication to the linux environment in the Edison)
+## Step 2: Install FTDI Driver 
+This allows serial communication to the linux environment in the Edison.
+Run this program **as administrator** to install the FTDI driver
+`CDM v2.12.00 WHQL Certified.exe`
 
-## Step 3: Install Edison Driver (This allows to program it from ARDUINO IDE)
+## Step 3: Install Edison Driver
+This allows to program it from ARDUINO IDE and to access Disk Drive
+Run this program **as administrator** to install the EDISON COM USB Ports driver
+`IntelEdisonDriverSetup1.2.1.exe`
 
 ## Step 4: Known Issues and final checks
 * Disable RNDIS Device
