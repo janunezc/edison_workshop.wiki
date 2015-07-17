@@ -16,3 +16,10 @@ You need to download it, unpack it to the root folder of your Edison drive.
 Using putty execute this command in the LINUX environment of the Edison board.
 
 `reboot ota`
+
+(!) Alternatively, can use this procedure instead of `reboot ota` one:
+# Connect to Edison through PuTTY 
+# Reboot the device
+# while it is rebooting, hit any key in PuTTY to to interrupt the boot process and enter the maintenance console.
+# execute `run do_ota` to perform the flashing process
+ 
