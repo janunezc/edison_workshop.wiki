@@ -4,16 +4,18 @@ Steps for Basic BLINK Experiment
 
 1. Open File > Examples > 01.Basics > Blink
 
+1. Notice the sketch has two main functions: setup() and loop(). Setup function runs once when the sketch is executed; loop is executed "eternally" every time it finishes it gets called again.
+
 1. Modify the setup() method so that it looks like this:
-
-`C++
-
-void setup() {`
-  `// initialize digital pin 13 as an output.`
-  `Serial.begin(9600); //Initiates Serial Port Monitor at 9600 bauds`
-  `Serial.println("BLINK SETUP"); //Sends "Blink Setup" to Serial Port Monitor`
-  `pinMode(13, OUTPUT);`
-`}`
+<pre>
+    // the setup function runs once when you press reset or power the board
+    void setup() {
+  
+      Serial.begin(9600); //initialize Serial Port
+      Serial.println("BLINK SETUP"); //Sends "BLINK SETUP" to serial port
+      pinMode(13, OUTPUT); // initialize digital pin 13 as an output.
+    }
+</pre>
 
 1. Modify the loop() function so that it looks like this:
 <pre>
