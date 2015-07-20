@@ -33,4 +33,4 @@ Steps for Basic BLINK Experiment
 
 1. Compile and send the sketch to the Intel Edison Board by clicking on the "Right Arrow" button in the tool bar or by using the menu Sketch > Upload (Ctrl+U)
 
-1. Open the Serial Monitor by clicking on the Magnifying glass in the toolbar far right, or by hitting 
+1. Open the Serial Monitor by clicking on the Magnifying glass in the toolbar far right, or by hitting [CTRL + SHIFT + M] 
