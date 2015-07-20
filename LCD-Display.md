@@ -15,3 +15,6 @@ Steps for LCD Display Basic Exercise "Hello World"
 
 1. Notice the LCD shows "Hello Maker" and the color codes as they vary. Background color in the LCD varies consequently.
 
+##(!) CHALLENGE
+Modify the sketch so that it begins with blue instead of red.
+
