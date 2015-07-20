@@ -13,3 +13,5 @@ Steps for LCD Display Basic Exercise "Hello World"
 
 1. Compile and send the sketch to the Intel Edison Board by clicking on the "Right Arrow" button in the tool bar or by using the menu Sketch > Upload (Ctrl+U)
 
+1. Notice the LCD shows "Hello Maker" and the color codes as they vary. Background color in the LCD varies consequently.
+
