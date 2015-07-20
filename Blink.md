@@ -38,3 +38,11 @@ Steps for Basic BLINK Experiment
 1. Open the Serial Monitor by clicking on the Magnifying glass in the toolbar far right, or by hitting [CTRL + SHIFT + M] 
 
 1. Notice the new messages coming to the Serial Monitor when LED is turned on and off.
+
+## (!) Challenge
+Modify the sketch so that it blinks every half of a seconds.
+
+## More Info
+You can find the final working file of this exercise here:
+
+https://raw.githubusercontent.com/janunezc/edison_workshop/master/ex_01_blink/blink_end/blink_end.ino
