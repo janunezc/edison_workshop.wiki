@@ -1,14 +1,16 @@
 Install ARDUINO IDE.
 
-If you have the SDCARD look for it in `/installers/3-ArdunoIDE` folder
+1. Workshop SD Card Location:  `edison_workshop/installers/03_arduino_ide/arduino-1.6.5-r2-windows.exe`
 
-Connect to a non-proxy Network
+1. Run the exe file and follow instructions/defaults
 
-Run Arduino IDE
+1. Connect to a non-proxy Network
 
-Go to Tools > Board: ??? > Boards Manager
+1. Run Arduino IDE
 
-Search for "Intel Edison"
+1. Go to Tools > Board: ??? > Boards Manager
 
-Install Intel Edison Decriptor.
+1. Search for "Intel Edison" and Install the board definition
+
+1. Restart Arduino IDE
 
