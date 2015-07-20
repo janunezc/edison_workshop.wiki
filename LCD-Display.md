@@ -11,3 +11,5 @@ Steps for LCD Display Basic Exercise "Hello World"
 
 1. In ARDUINO IDE Open the LCD Hello World sketch located in $(edison_workshop)/ex_02_lcd/HelloWorld/HelloWorld.ino
 
+1. Compile and send the sketch to the Intel Edison Board by clicking on the "Right Arrow" button in the tool bar or by using the menu Sketch > Upload (Ctrl+U)
+
