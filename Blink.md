@@ -17,15 +17,15 @@ void setup() {`
 
 1. Modify the loop() function so that it looks like this:
 
-    void loop() {
-      Serial.println("TURNING BLINK LED ON");
-      digitalWrite(13, HIGH);   // turn the LED on (HIGH is the voltage level)
-      delay(1000);              // wait for a second
+`    void loop() {`
+      `Serial.println("TURNING BLINK LED ON");`
+      `digitalWrite(13, HIGH);   // turn the LED on (HIGH is the voltage level)`
+      `delay(1000);              // wait for a second`
   
-      Serial.println("TURNING BLINK LED OFF");
-      digitalWrite(13, LOW);    // turn the LED off by making the voltage LOW
-      delay(1000);              // wait for a second
-    }
+      `Serial.println("TURNING BLINK LED OFF");`
+      `digitalWrite(13, LOW);    // turn the LED off by making the voltage LOW`
+      `delay(1000);              // wait for a second`
+    `}`
 
 1. Compile and send the sketch to the Intel Edison Board by clicking on the "Right Arrow" button in the tool bar or by using the menu Sketch > Upload (Ctrl+U)
 
