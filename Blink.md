@@ -6,6 +6,8 @@ Steps for Basic BLINK Experiment
 
 1. Notice the sketch has two main functions: setup() and loop(). Setup function runs once when the sketch is executed; loop is executed "eternally" every time it finishes it gets called again.
 
+1. Compile and send the sketch to the Intel Edison Board by clicking on the "Right Arrow" button in the tool bar or by using the menu Sketch > Upload (Ctrl+U). Wait for the "Transfer Complete" message on ARDUINO IDE's terminal. Once the sketch is uploaded, the "13 pin" LED will blink.
+
 1. Modify the setup() method so that it looks like this:
 <pre>
     // the setup function runs once when you press reset or power the board
