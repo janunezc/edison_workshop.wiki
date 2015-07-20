@@ -1,6 +1,8 @@
 Install ARDUINO IDE.
 
-1. Workshop SD Card Location:  `edison_workshop/installers/03_arduino_ide/arduino-1.6.5-r2-windows.exe`
+1. Workshop SD Card Location:  
+
+   `edison_workshop/installers/03_arduino_ide/arduino-1.6.5-r2-windows.exe`
 
 1. Run the exe file and follow instructions/defaults
 
