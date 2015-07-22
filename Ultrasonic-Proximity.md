@@ -14,10 +14,11 @@ This consists of controlling a servo motor based on the readings from a knob POT
 
 1. Compile and send the sketch to the Intel Edison Board by clicking on the "Right Arrow" button in the tool bar or by using the menu Sketch > Upload (Ctrl+U)
 
-1. Notice the LCD shows "Hi!. I'm SERVO" and the background color stays on light blue.
+1. Notice the LCD shows "Hi!. I'm PROXIMI" and the background color becomes under control of POT connected to A0, ranging between extreme red to extreme blue.
 
-1. Also notice POT VALUE:### is shown in the second row of the display.
+1. Also notice DISTANCE:### cm is shown in the second row of the display.
+
+1. Also the SERVO motor angle is controlled by the distance detected by the Ultrasonic Sensor when it is below 20 centimeters.
 
 ##(!) CHALLENGE
-Let's make LCD Display show the angle instead of the POT value.
-Also, lets explore if your SERVO supports the whole 0-179 degree range.
+Let's make Ultrasonic Distance sensor readings more stable.
