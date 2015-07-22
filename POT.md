@@ -1,11 +1,11 @@
-POT Exercise
+##POT Exercise
 
 This consists of a knob sensor known as POT or "variable resistor" being connected to the Edison and read and displayed in the LCD Display.
 
-Pre-requisites:
+##Pre-requisites:
 1. You should have already executed [LCD Display]
 
-Steps:
+##Steps:
 1. Assembly the Intel Edison Board with the Seeed Grove Starter Kit Interface Shield
 
 1. Connect the RGB LCD Display to one of the I2C Ports in the Groove Shield
