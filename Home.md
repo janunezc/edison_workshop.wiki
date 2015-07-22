@@ -10,7 +10,7 @@
   * [[Servo Motor]]
   * [[Ultrasonic Proximity]]
   * [[pvCloud]]
-    * [[Setup an Application]]
+    * [[Login and Setup a pvCloudApp]]
     * [[Download NodeJS Driver]]
     * [[IoT Blink]]
     * [[Sensors]]
