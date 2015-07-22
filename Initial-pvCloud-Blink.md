@@ -15,7 +15,7 @@ This consists of modifying BLINK sketch to send data to pvCloud.
 
 1. Execute the wget command in the Linux console of Edison with Putty. This will download the pvCloud driver to your Edison and connect it to your pvCloud App.
 
-1. run the following command in the Linux console of your Edison in Putty
+1. Run the following command in the Linux console of your Edison in Putty
 
 <pre>
 node ~/pvcloud_api.js action='add_value' value='TEST' value_type='TEXT' value_label='WORKSHOP' captured_datetime='2000-01-01+00:00'
