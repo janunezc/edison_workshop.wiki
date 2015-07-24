@@ -13,7 +13,5 @@
     * [[My First pvCloud Interactions]]
     * [[Initial pvCloud Blink]]
     * [[Login and Setup a pvCloudApp]]
-    * [[Download NodeJS Driver]]
-    * [[IoT Blink]]
     * [[Sensors]]
     * [[Effectors]]
