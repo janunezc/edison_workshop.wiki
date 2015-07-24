@@ -12,6 +12,7 @@ In this exercise, we will connect a sensor of your choice and send its data to y
 1. Copy the pvcloud-lib folder (`edison_workshop\libraries\pvcloud-lib`) to your Arduino IDE libraries instance (`C:\arduino-1.6.5-r2\libraries`)
 
 1. Create a new sketch (File > New) and make it look like this:
+
 <pre>
 
 #include "pvcloud_lib.h"
