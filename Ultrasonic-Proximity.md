@@ -1,8 +1,13 @@
 [[Home]] | [[Servo Motor]] | [[pvCloud]]
 
-##Ultrasonic Proximity Exercise
+##Description
 
 This consists of controlling a servo motor based on the readings from a knob POT sensor and displayed in the LCD Display.
+
+#### HATS:
+* Annoyed Electronics Again (just at the beginning)
+* Proud Electronics Guru Again (with some bit of doubt)
+* Scared Programmer (its C++)
 
 ##Pre-requisites:
 1. You should have already executed [[LCD Display]], [[POT]] and [[Servo Motor]] exercises
