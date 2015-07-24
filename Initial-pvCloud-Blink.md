@@ -22,3 +22,6 @@ system("node ~/pvcloud_api.js action='add_value' value='BLINK' value_type='TEXT'
 
 1. In pvCloud verify that the latest value changes with each blink iteration.
 * Go to Your App in pvCloud > Docs & Drivers Tab > Technical Details section > Example #3 > 2nd Link (no optional parameters)
+
+## Challenge
+Try to determine how fast (how frequently) you can send data to pvCloud for your network conditions.
