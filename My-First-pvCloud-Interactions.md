@@ -1,6 +1,5 @@
 [[Home]] | [[Login and Setup a pvCloudApp]]
 
-##pvCloud BLINK Exercise
 This consists of sending commands and data to pvCloud via Linux terminal and via Browser calls.
 
 ##Pre-requisites:
