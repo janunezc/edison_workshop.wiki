@@ -13,8 +13,7 @@ In this exercise, we will connect a sensor of your choice and send its data to y
 
 1. Copy the pvcloud_arduino_library folder (`edison_workshop\libraries\pvcloud_arduino_library`) to your Arduino IDE libraries instance (`C:\arduino-1.6.5-r2\libraries`)
 
-1. Using the ARDUINO IDE, open the base exercise program located in the following path:
-`edison_workshop\ex_08_pvCloud_Sensors\sensors_pvcoud_base\sensors_pvcoud_base.ino`
+1. Using the ARDUINO IDE, open the base exercise program located in the following path: `edison_workshop\ex_08_pvCloud_Sensors\sensors_pvcoud_base\sensors_pvcoud_base.ino`
 
 1. Read the code, discuss it with your peer and instructor if necessary to understand its main features:
 
