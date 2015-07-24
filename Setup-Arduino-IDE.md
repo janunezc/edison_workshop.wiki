@@ -1,4 +1,4 @@
-Install ARDUINO IDE.
+## Install ARDUINO IDE.
 
 1. Open Windows File Manager on the following Workshop SD Card Location:  
 
@@ -21,7 +21,7 @@ Install ARDUINO IDE.
    * Extract to C:\
    * This will create a folder named `C:\arduino-1.6.5-r2` from which you can run ARDUINO IDE
 
-
+## Setting up ARDUINO IDE for Intel Edison
 1. Open the ARDUINO IDE by running the arduino.exe file located at `C:\arduino-1.6.5-r2`
 
 1. In the Menu, go to `Tools > Board:{{some board name}} > Intel Edison` (at the very bottom of the list)
