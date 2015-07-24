@@ -1,6 +1,13 @@
 [[Home]] | [[Login and Setup a pvCloudApp]]
 
+##Description
 This consists of sending commands and data to pvCloud via Linux terminal and via Browser calls.
+
+#### HATS
+* `Programmer` pre-Guru
+* `Linux` Genius
+* `Web Communications` Rockstar
+* Just a very `daring person`
 
 ##Pre-requisites:
 1. You should have already executed [[LCD Display]], [[POT]] and [[Servo Motor]] and [[Ultrasonic Proximity]] exercises
