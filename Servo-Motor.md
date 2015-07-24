@@ -1,3 +1,5 @@
+[[Home]] | [[POT]] | [[Ultrasonic Proximity]]
+
 ##SERVO MOTOR Exercise
 
 This consists of controlling a servo motor based on the readings from a knob POT sensor and displayed in the LCD Display.
