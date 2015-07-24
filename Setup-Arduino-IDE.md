@@ -22,8 +22,10 @@ Install ARDUINO IDE.
    * This will create a folder named `C:\arduino-1.6.5-r2` from which you can run ARDUINO IDE
 
 
-1. Go to Tools > Board: ??? > Boards Manager
+1. Open the ARDUINO IDE by running the arduino.exe file located at `C:\arduino-1.6.5-r2`
 
-1. Search for "Intel Edison" and Install the board definition
+1. In the Menu, go to `Tools > Board:{{some board name}} > Intel Edison` (at the very bottom of the list)
 
-1. Restart Arduino IDE
+1. Also in the Menu, verify the option now reads `Tools > Board: Intel Edison`
+
+1. In the menu, select the port for your edison at `Tools > Port`
