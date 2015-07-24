@@ -40,5 +40,7 @@ In this exercise, we will connect a sensor of your choice and send its data to y
 
 * use this call to send the actual numeric value:
 
-`pvCloud.SendFloat("SENSOR_NEW_VALUE", sensorValue);`
+> `pvCloud.SendFloat("SENSOR_NEW_VALUE", sensorValue);`
 
+* You can find an example for the POT Sensor in the sketch located here:
+> `edison_workshop\ex_08_pvCloud_Sensors\sensors_pvcoud_POT`
