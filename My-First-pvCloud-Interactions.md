@@ -23,14 +23,12 @@ This consists of sending commands and data to pvCloud via Linux terminal and via
 node ~/pvcloud_api.js action='add_value' value='TEST' value_type='TEXT' value_label='WORKSHOP' captured_datetime='2000-01-01+00:00'
 </pre>
    * notice it returns some JSON code with the data that was sent to the database.
-
 1. Run the following command in the linux console to get the latest record sent to pvCloud for this app
 
 <pre>
 node ~/pvcloud_api.js action='get_last_value' value_label=''
 </pre>
    * notice this returns some JSON code with the data of the last entry sent to pvCloud for this app.
-
 1. In pvCloud web site, in the "Docs & Drivers" tab, collapse the "ARDUINO & NodeJS" section and expand the "Technical Details" section
 
 1. Look for example #2 - "Get the last value" and click on the 2nd link of the example (no optional parameters one)
