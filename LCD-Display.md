@@ -1,6 +1,13 @@
 [[Home]] | [[Blink]] | [[POT]]
 
-Steps for LCD Display Basic Exercise "Hello World"
+## Description
+In this exercise you will program the Edison Board and make all connections needed to display data in an LCD Display (LCD=Liquid Crystal Display)
+
+You will also learn some ways to change the background color of an LCD RGB Display
+
+#### HATS: `Happy Programmer`, `Daring Electronics`
+
+## Steps for LCD Display Basic Exercise "Hello World"
 
 1. Assembly the Intel Edison Board with the Seeed Grove Starter Kit Interface Shield
 
