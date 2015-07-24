@@ -12,6 +12,5 @@
   * [[pvCloud]]
     * [[My First pvCloud Interactions]]
     * [[Initial pvCloud Blink]]
-    * [[Login and Setup a pvCloudApp]]
     * [[Sensors]]
     * [[Effectors]]
