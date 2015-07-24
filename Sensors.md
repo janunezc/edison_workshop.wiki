@@ -13,65 +13,25 @@ In this exercise, we will connect a sensor of your choice and send its data to y
 
 1. Copy the pvcloud_arduino_library folder (`edison_workshop\libraries\pvcloud_arduino_library`) to your Arduino IDE libraries instance (`C:\arduino-1.6.5-r2\libraries`)
 
-1. Create a new sketch (File > New) and make it look like this:
+1. Using the ARDUINO IDE, open the base exercise program located in the following path:
 
-<pre>
+`edison_workshop\ex_08_pvCloud_Sensors\sensors_pvcoud_base\sensors_pvcoud_base.ino`
 
-#include "pvcloud_lib.h"
+1. Read the code, discuss it with your peer and instructor if necessary to understand its main features:
+* Setup Function: 
 
-void setup() {
-  pvCloud.SendString("SKETCH MONITOR","SETUP BEGINS");
-  pvCloud.LogEntry("setup() begin");
-  // put your setup code here, to run once:
+   1. It reports to pvCloud that the function started, it also logs in a local log file in Linux that the function started. 
 
-  previousValueTest();
+   1. It does a BLINK routine to let the user know that the program is starting.
 
+   1. It performs a "Previous Value Test" fakes a change on a value that should meet a predefined trigger to be considered an important change.
 
+   1. It reports to pvCloud a to the local log file that the Setup() function finished.
 
-  pvCloud.SendString("SKETCH MONITOR","SETUP COMPLETE");
-  pvCloud.LogEntry("setup() end");
-}
+* The valueHasChanged() function: It determines if a value has changed in compared with a "previous value" and an specified trigger.
 
-void loop() {
-  // put your main code here, to run repeatedly:
+* The previousValueTest() function: It just tests that the logic in valueHasChanged really works.
 
-}
-
-int previousValue = -1;
-bool valueHasChanged(int value, int trigger){
-    if(abs(value-previousValue)>=trigger || previousValue == -1){
-      previousValue = value;
-      return true;
-    }
-    else {
-      return false;
-    }
-}
+* The blinkSignal() function: It blinks 5 times.
 
 
-void previousValueTest(){
-  int fakeTrigger = 5;
-  int fakeValue = 100;
-  if(valueHasChanged(fakeValue,fakeTrigger)){
-    pvCloud.SendString("SKETCH MONITOR","previousValueTest() Successfully detected first value change");
-  }
-
-  fakeValue = 102;
-  if( ! valueHasChanged(fakeValue,fakeTrigger)){
-    pvCloud.SendString("SKETCH MONITOR","previousValueTest() Successfully detected small value as no big deal");
-  }
-
-  fakeValue = 110;
-  if( ! valueHasChanged(fakeValue,fakeTrigger)){
-    pvCloud.SendString("SKETCH MONITOR","previousValueTest() Successfully detected important value change");
-  }  
-}
-
-</pre>
-
-1. Modify the sketch to read your sensor, verify if sensor value has changed since last reading, and if it has changed, submit the value to pvCloud using the following instruction from the library:
-
-<pre>
-
-
-</pre>
