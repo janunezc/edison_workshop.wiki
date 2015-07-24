@@ -8,6 +8,5 @@ This workshop works with a BETA / Preview instance of pvCloud hosted at <a href=
 * [[Initial pvCloud Blink]]
 * [[Login and Setup a pvCloudApp]]
 * [[Download NodeJS Driver]]
-* [[IoT Blink]]
 * [[Sensors]]
 * [[Effectors]]
