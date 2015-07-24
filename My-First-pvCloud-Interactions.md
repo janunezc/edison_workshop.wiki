@@ -18,13 +18,11 @@ This consists of sending commands and data to pvCloud via Linux terminal and via
 1. Execute the wget command in the Linux console of Edison with Putty. This will download the pvCloud driver to your Edison and connect it to your pvCloud App.
 
 1. Run the following command in the Linux console of your Edison in Putty
-
 <pre>
 node ~/pvcloud_api.js action='add_value' value='TEST' value_type='TEXT' value_label='WORKSHOP' captured_datetime='2000-01-01+00:00'
 </pre>
    * notice it returns some JSON code with the data that was sent to the database.
 1. Run the following command in the linux console to get the latest record sent to pvCloud for this app
-
 <pre>
 node ~/pvcloud_api.js action='get_last_value' value_label=''
 </pre>
