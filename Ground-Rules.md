@@ -9,4 +9,4 @@
    * Web Communications Expert
    * Electronics Expert
    * ... and many more...
-1. No mater how much fun you have, never forget this is serious.
+1. No mater how much fun you have, try not to forget this is serious.
