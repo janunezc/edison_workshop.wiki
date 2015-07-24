@@ -3,7 +3,7 @@
 ## Description: 
 This procedure shows how to setup Intel Edison drivers and the actual board to program it from your laptop.
 
-#### HATs: `Windows Administration Geek`
+#### HATs: `Windows Administration Geek` 
 
 ## Steps:
 
