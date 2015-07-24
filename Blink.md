@@ -1,6 +1,11 @@
 [[Home]] | [[Setup Arduino IDE]] | [[LCD Display]]
 
-Steps for Basic BLINK Experiment
+## Description
+This will be our first program sent to the Edison board from the ARDUINO IDE.
+
+#### HATs: `Programmer`, `Programmer`
+
+## Steps for Basic BLINK Experiment
 
 1. Open ARDUINO IDE and Configure it for Intel Edison on the proper PORT
 
@@ -47,4 +52,4 @@ Modify the sketch so that it blinks every half of a seconds.
 ## More Info
 You can find the final working file of this exercise here:
 
-https://raw.githubusercontent.com/janunezc/edison_workshop/master/ex_01_blink/blink_end/blink_end.ino
+`edison_workshop/master/ex_01_blink/blink_end/blink_end.ino`
