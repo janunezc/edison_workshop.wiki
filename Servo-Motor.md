@@ -4,7 +4,9 @@
 
 This consists of controlling a servo motor based on the readings from a knob POT sensor and displayed in the LCD Display.
 
-### HATS: `Proud Electronics Guru (I get POT)` `Happy Programmer (even in C++)`
+### HATS: 
+* `Proud Electronics Guru (I get POT)` 
+* `Happy Programmer (even in C++)`
 
 ##Pre-requisites:
 1. You should have already executed [[LCD Display]] and [[POT]] exercises
