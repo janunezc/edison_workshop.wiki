@@ -1,3 +1,5 @@
+[[Home]] | [[LCD Display]] | [[Servo Motor]]
+
 ##POT Exercise
 
 This consists of a knob sensor known as POT or "variable resistor" being connected to the Edison and read and displayed in the LCD Display.
