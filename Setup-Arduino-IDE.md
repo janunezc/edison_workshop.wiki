@@ -1,5 +1,10 @@
 [[Home]] | [[Windows Driver's Setup for Edison]] | [[Blink]]
 
+## Description
+In this part, we'll install and configure ARDUINO IDE in your computer to program an Intel Edison board.
+
+#### HATs: `Windows Administration Geek`
+
 ## Install ARDUINO IDE.
 
 1. Open Windows File Manager on the following Workshop SD Card Location:  
