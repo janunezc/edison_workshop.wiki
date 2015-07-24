@@ -33,4 +33,12 @@ In this exercise, we will connect a sensor of your choice and send its data to y
 
    * The blinkSignal() function: It blinks 5 times.
 
+1. Send the program to the Edison Board and determine if it is working properly.
+   * Use the Docs & Drivers tab, "Technical Details" section, Example #3, Second Link, to determine if values are arriving to pvCloud. You can add a `&optional_last_limit=10` parameter to the end of the URL to get just a subset of the values.
+
+1. CHALLENGE: Modify the loop() function to read the sensor of your choice, and send the value to pvCloud if it changes beyond a trigger of 20. If you chose a binary type of sensor (push button for instance) then the trigger requirement is not applicable, you just send the value to pvCloud when value changes.
+
+* use this call to send the actual numeric value:
+
+`pvCloud.SendFloat("SENSOR_NEW_VALUE", sensorValue);`
 
