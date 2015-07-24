@@ -1,3 +1,5 @@
+[[Home]] | [[Setup Arduino IDE]] | [[LCD Display]]
+
 Steps for Basic BLINK Experiment
 
 1. Open ARDUINO IDE and Configure it for Intel Edison on the proper PORT
