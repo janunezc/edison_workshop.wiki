@@ -1,13 +1,15 @@
 [[Home]] | [[LCD Display]] | [[Servo Motor]]
 
-##POT Exercise
+## Description
 
 This consists of a knob sensor known as POT or "variable resistor" being connected to the Edison and read and displayed in the LCD Display.
 
-##Pre-requisites:
+#### HATS: `LCD Expert` `Annoyed Electronics (how come POT??)`
+
+## Pre-requisites:
 1. You should have already executed [[LCD Display]]
 
-##Steps:
+## Steps:
 1. Connect the POT Sensor to the A0 port in the Grooove Interface.
 
 1. Open ARDUINO IDE 
