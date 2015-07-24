@@ -18,10 +18,23 @@ Run this program **as administrator** to install the FTDI driver
 This allows to program it from ARDUINO IDE and to access Disk Drive
 Run this program **as administrator** to install the EDISON COM USB Ports driver
 
-`edison_workshop\installers\01_drivers`\\`IntelEdisonDriverSetup1.2.1.exe`
+`edison_workshop\installers\01_drivers`\\**`IntelEdisonDriverSetup1.2.1.exe`**
 
+## Step 4: Verifications
+1. Open Windows Device Manager
+
+1. Verify the following ports are now available. If not present, reboot your computer and verify again.
+   * Network Adapters
+      * `Intel Edison USB RNDIS Device ##` _**(!) You may need to disable this device (right-click > disable) if it conflicts with your WIFI Connection.**_
+   * Ports (COM & LPT)
+      * `Intel Edison Composite Device (COM##)`
+      * `Intel Edison Virtual Com Port `**`(COM##)`** _**(!) Take note of the COM Port assigned. This will be used to connect ARDUINO IDE to the Edison**_
+      * `USB Serial Port `**`(COM##)`**  _**(!) Take note of the COM Port assigned. This will be used to access LINUX Terminal using puTTY**_
 
 ## Step 4: Known Issues and final checks
 * Edison Ethernet Driver may conflict with your actual WIFI Connection in your laptop. If that happen you'll need to disable RNDIS device driver in Windows Device Manager
 
-* Verify Ports
+* If ports are not showing up in the Device Manager, you may need to reboot the whole thing by
+  1. Power off the Edison board by unplugging all connectors
+  1. Power it back on and connect it back to your computer
+  1. Reboot your computer
