@@ -3,7 +3,7 @@
 ## Description
 This will be our first program sent to the Edison board from the ARDUINO IDE.
 
-#### HATs: `Daring Programmer`, `Electronics Nubbie`, `Yes.. Daring Programmer`
+#### HATs: `Daring Programmer`, `Electronics Nubbie`
 
 ## Steps for Basic BLINK Experiment
 
