@@ -12,7 +12,7 @@ This procedure shows how to setup Intel Edison drivers and the actual board to p
 This allows serial communication to the linux environment in the Edison.
 Run this program **as administrator** to install the FTDI driver
 
-`edison_workshop\installers\01_drivers`\`CDM v2.12.00 WHQL Certified.exe`
+`edison_workshop\installers\01_drivers`\\`CDM v2.12.00 WHQL Certified.exe`
 
 [download](https://dl.dropboxusercontent.com/u/33003688/edison_workshop_files/installers/01_drivers/CDM%20v2.12.00%20WHQL%20Certified.exe)
 
