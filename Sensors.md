@@ -1,4 +1,4 @@
-[[Home]] 
+[[Home]] | [[pvCloud]]
 
 ## Description
 In this exercise, we will connect a sensor of your choice and send its data to your pvCloud app.
