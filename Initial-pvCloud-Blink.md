@@ -15,5 +15,10 @@ This experiment implements a normal BLINK example and adds one line of code to n
 
 1. Modify the sketch by adding this line to the beginning of the loop() function
 <pre>
-system(" node ~/pvcloud_api.js action='add_value' value='TEST' value_type='TEXT' value_label='WORKSHOP' captured_datetime='2000-01-01+00:00'");
+system("node ~/pvcloud_api.js action='add_value' value='BLINK' value_type='TEXT' value_label='BLINK_TEST' captured_datetime='2000-01-01+00:00'");
 </pre>
+
+1. Send the modified sketch to the Edison Board and verify it properly blinks.
+
+1. In pvCloud verify that the latest value changes with each blink iteration.
+* Go to Your App in pvCloud > Docs & Drivers Tab > Technical Details section > Example #3 > 2nd Link (no optional parameters)
