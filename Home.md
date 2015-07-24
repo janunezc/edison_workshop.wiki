@@ -1,5 +1,6 @@
 # Welcome to the edison_workshop wiki!
 
+1. [[Ground Rules]]
 1. [[Windows Driver's Setup for Edison]]
 1. [[Flash latest Image]] (Already done for the workshop)
 1. [[Setup Arduino IDE]]
