@@ -1,7 +1,7 @@
 [[Home]]
 
 1. This workshop has a "minimal reading design"
-1. You read: if you understand then just do it; if you have any doubt, just ask and we will figure it out.
+1. You read, if you understand then just do it; if you have any doubt, just ask and we will figure it out.
 1. You will be changing your hat multiple times; wearing multiple hats, and having a good mix between fun, uncertainty, doubt, fears, frustration, and fun again. 
    * Windows Expert
    * Linux Expert
