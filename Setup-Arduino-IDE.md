@@ -1,3 +1,5 @@
+[[Home]] | [[Windows Driver's Setup for Edison]] | [[Blink]]
+
 ## Install ARDUINO IDE.
 
 1. Open Windows File Manager on the following Workshop SD Card Location:  
