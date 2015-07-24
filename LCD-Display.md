@@ -1,3 +1,5 @@
+[[Home]] | [[Blink]] | [[POT]]
+
 Steps for LCD Display Basic Exercise "Hello World"
 
 1. Assembly the Intel Edison Board with the Seeed Grove Starter Kit Interface Shield
