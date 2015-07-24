@@ -6,7 +6,5 @@ This workshop works with a BETA / Preview instance of pvCloud hosted at <a href=
 
 * [[My First pvCloud Interactions]]
 * [[Initial pvCloud Blink]]
-* [[Login and Setup a pvCloudApp]]
-* [[Download NodeJS Driver]]
 * [[Sensors]]
 * [[Effectors]]
