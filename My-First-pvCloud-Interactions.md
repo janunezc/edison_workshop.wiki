@@ -1,7 +1,7 @@
 [[Home]] | [[Login and Setup a pvCloudApp]]
 
 ##pvCloud BLINK Exercise
-This consists of modifying BLINK sketch to send data to pvCloud.
+This consists of sending commands and data to pvCloud via Linux terminal and via Browser calls.
 
 ##Pre-requisites:
 1. You should have already executed [[LCD Display]], [[POT]] and [[Servo Motor]] and [[Ultrasonic Proximity]] exercises
@@ -22,7 +22,6 @@ This consists of modifying BLINK sketch to send data to pvCloud.
 <pre>
 node ~/pvcloud_api.js action='add_value' value='TEST' value_type='TEXT' value_label='WORKSHOP' captured_datetime='2000-01-01+00:00'
 </pre>
-
    * notice it returns some JSON code with the data that was sent to the database.
 
 1. Run the following command in the linux console to get the latest record sent to pvCloud for this app
@@ -30,7 +29,6 @@ node ~/pvcloud_api.js action='add_value' value='TEST' value_type='TEXT' value_la
 <pre>
 node ~/pvcloud_api.js action='get_last_value' value_label=''
 </pre>
-
    * notice this returns some JSON code with the data of the last entry sent to pvCloud for this app.
 
 1. In pvCloud web site, in the "Docs & Drivers" tab, collapse the "ARDUINO & NodeJS" section and expand the "Technical Details" section
