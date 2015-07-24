@@ -18,6 +18,7 @@ In this exercise, we will connect a sensor of your choice and send its data to y
 `edison_workshop\ex_08_pvCloud_Sensors\sensors_pvcoud_base\sensors_pvcoud_base.ino`
 
 1. Read the code, discuss it with your peer and instructor if necessary to understand its main features:
+
 * Setup Function: 
 
    1. It reports to pvCloud that the function started, it also logs in a local log file in Linux that the function started. 
