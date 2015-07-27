@@ -19,7 +19,7 @@ In this part, we'll install and configure ARDUINO IDE in your computer to progra
    
    * Using the '...' ellipsis button of the 'Extract to' field, navigate to the following path
 
-   `C:\Users\{{username}}\AppData\Roaming` where {{username}} is the name of your windows account.
+   `C:\Users\{{username}}\AppData\Roaming` _where **{{username}}** is the name of your windows account._
 
    * This will create a folder with predefined settings named Arduino15 under `C:\Users\{{username}}\AppData\Roaming`
 
