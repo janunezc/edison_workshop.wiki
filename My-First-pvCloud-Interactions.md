@@ -23,7 +23,7 @@ This consists of sending commands and data to pvCloud via Linux terminal and via
 
 1. Open puTTY Serial Terminal (`edison_workshop\installers\putty.exe`)
 
-1. Connect your puTTY terminal to the COM PORT assigned to your Edison "USB Serial Port (COM##)" in Device Manager
+1. Connect your puTTY terminal to the COM PORT assigned to your Edison "USB Serial Port (COM##)" in Device Manager use 115200 as the port speed.
    * Hit Enter key in your laptop to get it talking to LINUX in the Edison Board
    * Login using 'root' user.
 
