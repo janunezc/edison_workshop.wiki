@@ -12,7 +12,9 @@ This consists of controlling a servo motor based on the readings from a knob POT
 1. You should have already executed [[LCD Display]] and [[POT]] exercises
 
 ##Steps:
-1. Connect the POT Sensor to the A0 port in the Grooove Interface.
+1. Connect the POT Sensor to the A0 port in the Groove Interface.
+
+1. Connect the SERVO MOTOR to the D6 port in the Groove Interface.
 
 1. Open ARDUINO IDE 
 
