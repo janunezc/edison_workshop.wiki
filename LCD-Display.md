@@ -14,7 +14,7 @@ You will also learn some ways to change the background color of an LCD RGB Displ
 1. Connect the RGB LCD Display to one of the I2C Ports in the Groove Shield
 
 1. Install LCD Library on ARDUINO IDE
-   1. Locate the `$(edison_workshop)/libraries/Grove_LCD_RGB_Backlight` folder and copy it (the folder) into the `c:\program files\arduino\libraries` folder.
+   1. Locate the `$(edison_workshop)/libraries/Grove_LCD_RGB_Backlight` folder and copy it (the folder) into the `c:\arduino-1.6.5-r2\libraries` folder.
 
 1. Open ARDUINO IDE (after libraries are properly copied in previous step)
 
