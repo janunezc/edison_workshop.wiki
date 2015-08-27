@@ -1,5 +1,7 @@
 [[Home]] | [[Login and Setup a pvCloudApp]]
 
+**(!) This procedure has to be already performed in EDISONS for the workshop.**
+
 ##Description
 This consists of sending commands and data to pvCloud via Linux terminal and via Browser calls.
 
