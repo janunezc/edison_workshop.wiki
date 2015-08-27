@@ -1,10 +1,10 @@
-[[Home]] | [[My First pvCloud Interactions]]
+[[Home]] | [[pvCloud]]
 
 ## Description
 This experiment implements a normal BLINK example and adds one line of code to notify pvCloud of each BLINK iteration.
 
 ## Pre-requisites
-1.  You should have already done [[My First pvCloud Interactions]] so that your Edison is already connected to a pvCloud App.
+1.  You should have already done [[pvCloud Setup for Edison]] so that your Edison is already connected to a pvCloud App.
 
 ## Steps
 1. Open ARDUINO IDE
