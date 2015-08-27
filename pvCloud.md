@@ -2,9 +2,11 @@
 
 pvCloud is a prototyping cloud service to accelerate the implementation of Internet-based inventions.
 
-This workshop works with a BETA / Preview instance of pvCloud hosted at <a href="https://costaricamakers.com/pvcloud" target="_blank">costaricamakers.com/pvcloud</a>
+This workshop works with a BETA / Preview instance of pvCloud hosted at <a href="https://costaricamakers.com/pvcloud" target="_blank">costaricamakers.com/pvcloud_pre</a>
 
-* [[pvCloud Setup for Edison]] (Not to be done during workshop)
+For the time of the workshop the [[pvCloud Setup for Edison]] should have been already performed over each EDISON used in the workshop.
+
+### Experiments
 * [[Initial pvCloud Blink]]
 * [[Sensors]]
 * [[Effectors]]
