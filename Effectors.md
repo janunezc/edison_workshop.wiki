@@ -11,7 +11,10 @@ In this exercise,you will team up with another pair and create a system that rea
 ## Considerations
 1. You may need to connect your Edison to another app in pvCloud so that two edisons are connected to the same app. To do so, you run the wget command of that downloads the pvCloud driver for a specific app in two Edisons.
 
-1. Use the `pvCloud.RetrieveStringValue(label)` function call of pvcloud_arduino_library to read values from pvCloud
+1. You can use any of the Retrieval functions in pvCloud library to get last values registered in pvCloud with a particular label:
+   * `pvCloud.RetrieveStringValue(label)` 
+   * `pvCloud.RetrieveFloatValue(label)` 
+   * `pvCloud.RetrieveIntValue(label)` 
 
 1. Good Luck!
 
