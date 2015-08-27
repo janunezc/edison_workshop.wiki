@@ -8,5 +8,5 @@ For the time of the workshop the [[pvCloud Setup for Edison]] should have been a
 
 ### Experiments
 * [[Initial pvCloud Blink]]
-* [[Sensors]]
-* [[Effectors]]
+* [[Sensors]] (Sending data to pvCloud using pvCloud's ARDUINO LIBRARY)
+* [[Effectors]] (Reading data from pvCloud to control things in the Edison)
