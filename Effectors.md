@@ -14,6 +14,7 @@ In this exercise,you will team up with another pair and create a system that rea
 1. You can use any of the Retrieval functions in pvCloud library to get last values registered in pvCloud with a particular label:
    * `pvCloud.RetrieveStringValue(label)` 
    * `pvCloud.RetrieveFloatValue(label)` 
+   * `pvCloud.RetrieveLongValue(label)` 
    * `pvCloud.RetrieveIntValue(label)` 
 
 1. Good Luck!
