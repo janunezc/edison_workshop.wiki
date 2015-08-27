@@ -11,7 +11,6 @@
   * [[Servo Motor]]
   * [[Ultrasonic Proximity]]
   * [[pvCloud]]
-    * [[My First pvCloud Interactions]]
     * [[Initial pvCloud Blink]]
     * [[Sensors]]
     * [[Effectors]]
