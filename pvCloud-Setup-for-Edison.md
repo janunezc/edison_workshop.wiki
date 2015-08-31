@@ -1,4 +1,4 @@
-[[Home]] | [[Login and Setup a pvCloudApp]]
+[[Home]] | [[pvCloud]]
 
 ### **(!) This procedure has to be already performed in EDISONS for the workshop.**
 
