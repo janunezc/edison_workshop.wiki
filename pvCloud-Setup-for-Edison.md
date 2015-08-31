@@ -12,7 +12,7 @@ This consists of sending commands and data to pvCloud via Linux terminal and via
 * Just a very `daring person`
 
 ##Pre-requisites:
-1. You should have already executed [[LCD Display]], [[POT]] and [[Servo Motor]] and [[Ultrasonic Proximity]] exercises
+1. A no-proxy, no-html-login WiFi should be available to connect to pvCloud via Internet
 
 ##Steps:
 1. Login to <a href="https://costaricamakers.com/pvcloud" target="_blank">pvCloud<a> using your workshop-provided Generic Account and Password. pvCloud will display a list of Apps named "Intel ##"
