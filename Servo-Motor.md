@@ -28,4 +28,3 @@ This consists of controlling a servo motor based on the readings from a knob POT
 
 ##(!) CHALLENGE
 Let's make LCD Display show the angle instead of the POT value.
-Also, lets explore if your SERVO supports the whole 0-179 degree range.
