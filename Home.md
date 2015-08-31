@@ -2,7 +2,7 @@
 
 1. [[Ground Rules]]
 1. [[Windows Driver's Setup for Edison]]
-1. [[Flash latest Image]] (Already done for the workshop)
+1. May not be needed. Only do if not done before by instructors: [[Flash latest Image]] 
 1. [[Setup Arduino IDE]]
 1. Experiments
   * [[Blink]]
